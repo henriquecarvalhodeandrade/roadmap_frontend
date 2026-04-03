@@ -1,0 +1,6 @@
+Os protocolos realizam um papel crítico para a comunicaçao pela internet, sao eles que garantem as regras de segurança de como os dados serao transportados pelas redes.
+
+O lado bom de se usar protocolos padronizados é que eles possibilitam que varios tipos de dispositivos de diferentes marcas e vendedores se comuniquem perfeitamente. Por exemplo: 
+
+- alguem que usa o facebook no google chrome se comuique com alguem que usa o facebook no firefox, microsoft edge ou qualquer outro navegador. isso é valido para tipos de sistemas operacionais tambem e operadoras. Contanto que eles aderem ao protocolo HTTP.
+

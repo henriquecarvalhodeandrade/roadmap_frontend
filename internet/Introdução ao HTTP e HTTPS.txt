@@ -1,0 +1,11 @@
+HTTP e HTTP Secure (HTTPS) são dois dos principais protocolos mais usados em aplicações baseadas na internet.
+
+HTTP: Funciona assim, ao visitar um site, seu client (Edge, Chrome, Firefox) irá mandar uma HTTP request (requisição HTTP) ao server (servidor), que estará pedindo a página de login, página home ou qualquer outra requisição. O site em sua vez vai mandar uma HTTP response (resposta) de volta ao client, nesta resposta, estarão os dados requeridos.
+
+A grande diferença entre HTTP e HTTPS é a criptografia dos dados, os sites usam os SSL/TLS para tal. Então podemos dizer que sites que utilizam o protocolo HTTPS são mais seguros que sites que apenas utilizam HTTP. Mais quais dados seriam protegidos, toricamente?
+- credenciais de login;
+- informações de pagamentos;
+- outros dados pessoais.
+
+Para identificar se um site utilza esses protocolos, veja na barra de url se voce encontra as iniciais "http" ou "https", ou entao um icone de cadeado no cantinho da url (indicando HTTPS).
+

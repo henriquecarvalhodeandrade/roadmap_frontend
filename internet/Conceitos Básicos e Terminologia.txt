@@ -1,0 +1,18 @@
+Para entendermos melhor a internet, é legal estrmos confortáveis com alguns termos e conceitos sobre ela.
+
+- Packet (pacote): uma pequena unidade de dados que é transmitido pela internet.
+
+- Router (roteador): um dispositivo que direciona pacotes pelas diferentes redes.
+
+- IP Address (endereço de IP): Uma assinatura de identificaçao unica para cada dispositivo na rede, é o ip que é usado para saber qual dispositivo correto receberá a mensagem.
+
+- Domain Name (nome de dominio): um nome leível para os humanos identificarem um site, exe: facebook.com.
+
+- DNS: responsável por traduir os nomes de dominio para endereços de IP.
+
+- HTTP: protocolo usado para transferir dados entre client (clientes, nós) e servers (servidores, computadores de empresas: facebook, google etc).
+
+- SSL/TLS: protocolos usados para garantir a comunicaçao segura pela internet.
+
+Esses termos sao essenciais para trabalharmos com aplicações e serviços baseados na internet.
+

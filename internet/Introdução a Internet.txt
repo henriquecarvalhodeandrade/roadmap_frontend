@@ -1,0 +1,16 @@
+É importante sabermos como a internet funciona pois, como desenvolvedores, ela é a base de como os aplicativos e softwares de hoje em dia funcionam.
+
+Antes de Entendermos o que é a internet, antes vamos aprender o que é uma Rede.
+Uma Rede (Network) é um grupo de computadores que estão conectados entre si, por ex: cada pessoa em sua casa deve ter uma rede de dispositivos ligados em si mesmos. E então todos estes dispositivos de cada pessoa, ao conectarem-se globalmente com os de outras pessoas, eles formarão uma grande rede, esta grande rede chamamos de Internet.
+
+"A internet é a rede das redes"
+
+A internet foi desenvolvida por volta de 1960 pelo Dartamento de Defesa dos Estados Unidos, com o objetivo de criar uma rede descentralizada de comunicação que poderia resistir a um possivel ataque nuclear. Com o passar dos anos, esta rede foi se tornando maior, envolvendo todo o globo terrestre e tornando-se uma rede complexa e sofisticada.
+
+Atualmente a internet se tornou essencial para a vida moderna, pois é com ela que:
+- acessamos qualquer tipo de informação;
+- nos comunicamos com as pessoas;
+- fazemos neócios;
+- muito mais;
+
+Por isso, fica claro qual a importancia de conhecermos a internet, suas tecnologias e protocolos, para nos tornarmos desenvolvedores melhores e preparados.
