@@ -1,5 +1,0 @@
-Como dito anteriormente SSL/TLS sao protocolos que servem para assegurar a segurança da comunicaçao de suas aplicações transmitidas na internet.
-
-Ao usar SSL/TLS, devemos tambem ter os seguintes conceitos chaves:
-
-- Certificates: 

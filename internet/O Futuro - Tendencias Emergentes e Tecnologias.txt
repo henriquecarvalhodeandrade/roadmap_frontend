@@ -1,0 +1,16 @@
+A internet é algo está sempre em constante mudanças, novas tecnologias surgem todos os dias, algumas ficam depreciadas e assim novas tendencias começam a tomar conta. Como um desenvolvedor, é seu dever estar atualizado frequentemente sobre a sua área, para que voce continue desenvolvendo cada vez mais serviços e aplicações efetivos e inovadores.
+
+Na data que estou escrevendo isso, 06/04/2026, estas sao as trends e technologies que estao moldando o futuro:
+
+- 5G: O 5G é a tecnologia mais recente da ultima geração da rede mobile. ela oferece maior velocidade, menor latencia, e mais capacidade comparado as antigas gerações. Permite novas aplicações como veiculos autonomos e sirurgias remotas.
+
+- Internet of Things - IoT (Internet das Coisas): A IoT refere-se ás redes de dispositivos fisicos, os chamados dispositivos inteligentes, ex: veiculos, casas inteligentes (alexa), e outros objetos conectados á internet e que podem se comunicar com outros demais dispositivos. Essa tecnologia revolucionou a industria de autocuidado, transporte e manufatura.
+
+- Artificial Intelligence (AI): A Inteligencia Artificial como o Machine Learning (aprendizado de máquinas) e o processamento de linguagem natural já estao são a fonte de uma imensidao de aplicações e serviços nos dias de hoje, desde assistentes de voz, chats inteligentes á detecção de fraude. Conforme a IA se aprimora, será mais comum vermos ela sendo usada nas industrias de saude, financias e educação.
+
+- Blockchain: A blockchain é uma tecnologia de contabilidade distribuida que permite de forma segura a transações descentralizadas. Usada para fortalecer uma grande margem de aplicações e serviços de hoje em dia, como criptomoedas e gerenciar cadeia de suprimentos.   
+
+- Edge Computing (Computação de Ponta): A computação de ponta refre-se ao ao processamento e armazenamento de dados em ponta, isto é, versatilidade dos dados. Não mais em data-centers centralizados. Isso possibilita analises em tempo real e aplicações com baixa latencia.
+
+Estando sempre ciente destas tecnologias e tendencias quem surgem, suas aplicações e serviços construidos terão vantagem no mercado por apresentarem melhor vantagem, capacidade e experiencia ao usuários.
+

@@ -1,0 +1,11 @@
+SSL/TLS são protocolos para encriptografar informações ao comunicar-se na internet.
+Conceitos que devemos ter noção:
+
+- Certificates (certificados): SSL/TLS certificates são usados para estabelecer confiança entre o client e o server. Esses certificados possuem a identidade do servidor e são assinados por um agente externo para verificar autenticidade.
+
+- Handshake (aperto de mão): Basicamente a conexao do client com o server trocam informações para negociar o algoritmo de encriptografia e outros parametros para estabelecerem uma conexao segura, ex: localização, horário, dispositivo, usuário.
+
+- Encryption (criptografia): Uma vez que a conexao segura é feita, os dados da comunicação serão encriptografados pelo algoritmo acordado e assim a troca de informação pode ser segura entre o client e o server.
+
+Ao contruir aplicações ou serviços online é deveras importante saber como o protocolo de segurança funciona e assegurar que seus trabalhos os apliquem da melhor forma possivel.
+
