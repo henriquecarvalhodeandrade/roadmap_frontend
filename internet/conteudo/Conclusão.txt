@@ -1,0 +1,11 @@
+Aprendemos muita coisa até então, vamos dar uma revisada naquilo que aprendemos:
+
+- A internet é uma rede global de redes de dispositivos interconectadas que utiliza de protocolos padronizados de comunicaçao para transferencia de dados.
+
+- A internet se conecta com dispositivos utilizando protocolos de rede como TCP/IP para localizar os dispositivos.
+
+- O Nucleo central da internet é que ela é uma grande rede de roteadores que realizam o trafego de dados pelos sistemas nela conectados.
+
+- Conceitos e nomenclaturas que devemos saber: packets, routers, IP Address, Domain Name, DNS, HTTP, HTTPS e SSL/TLS.
+
+- Cada protocolo tem grande importancia para sua funçao ao funcionamento da comunicaçao na internet, permitindo que diferentes tipos de dispositivos, sendo tanto de fabricantes quanto de revendedores, conversem entre si.
